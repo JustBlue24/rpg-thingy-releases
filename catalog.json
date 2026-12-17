@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "rpg-thingy",
+      "name": "RPG Thingy",
+      "minecraft": "1.21.1",
+      "neoforge": "21.1.268",
+      "manifest": "latest.json",
+      "server": null
+    }
+  ]
+}
