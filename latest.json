@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "v6",
+  "version": "v8",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -2931,6 +2931,13 @@
       "policy": "managed"
     },
     {
+      "path": "mods/remnant_mobs-neoforge-1.21.1-3.3.0.jar",
+      "size": 577374,
+      "sha256": "c375fd8da042ee64f23985a68ae3f47cf00882e9fd1af152116cdcf16131db0c",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/c375fd8da042ee64f23985a68ae3f47cf00882e9fd1af152116cdcf16131db0c",
+      "policy": "managed"
+    },
+    {
       "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
       "size": 341009,
       "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
@@ -2966,13 +2973,6 @@
       "policy": "managed"
     },
     {
-      "path": "mods/RPG-Thingy-Classes-1.0.0.jar",
-      "size": 23109,
-      "sha256": "cad7fe4e290898275e3fb3398154c47b606f7ab4a9f7392b38cb8a77d37037d6",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/cad7fe4e290898275e3fb3398154c47b606f7ab4a9f7392b38cb8a77d37037d6",
-      "policy": "managed"
-    },
-    {
       "path": "mods/RPG-Thingy-Coin-Economy-1.0.0.jar",
       "size": 18128,
       "sha256": "d8e807cbfc99e3758a313cc0eadf44703bc638b3d7b5afd47ddb48e17363cdff",
@@ -2984,6 +2984,13 @@
       "size": 26720,
       "sha256": "5857bc1081790901e17facce4c5436b62c03bc62384d201ec869568c60812da0",
       "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/5857bc1081790901e17facce4c5436b62c03bc62384d201ec869568c60812da0",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/RPG-Thingy-Core-1.1.1-beta.jar",
+      "size": 52267,
+      "sha256": "5702a24d8776a9e8e12e56bda4d5d6e50af00eabe557dab72307c5a2a9d3c164",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/5702a24d8776a9e8e12e56bda4d5d6e50af00eabe557dab72307c5a2a9d3c164",
       "policy": "managed"
     },
     {
@@ -3152,6 +3159,13 @@
       "size": 1298426,
       "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
       "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/solscharactersaves-1.21.1-1.0.3.jar",
+      "size": 307796,
+      "sha256": "25277f1f42cabe90e8a39100be24c1e01acc5dbbc8529257c85550697081eaf7",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/25277f1f42cabe90e8a39100be24c1e01acc5dbbc8529257c85550697081eaf7",
       "policy": "managed"
     },
     {
@@ -7565,6 +7579,13 @@
       "policy": "managed"
     },
     {
+      "path": "config/character_sheet-client.toml",
+      "size": 301,
+      "sha256": "40ad067343ffd4fb5f36ee8858f4cc1ddc91d7432cc8f638b0e263e7b60fd104",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/40ad067343ffd4fb5f36ee8858f4cc1ddc91d7432cc8f638b0e263e7b60fd104",
+      "policy": "seed"
+    },
+    {
       "path": "config/chatanimation.json",
       "size": 185,
       "sha256": "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58",
@@ -7594,9 +7615,9 @@
     },
     {
       "path": "config/chunky/tasks/minecraft/overworld.properties",
-      "size": 131,
-      "sha256": "0e2eacc01cd6e11b419fc5f333f9ddc99fbcfbc88008ba72e65e8af23412e3a7",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/0e2eacc01cd6e11b419fc5f333f9ddc99fbcfbc88008ba72e65e8af23412e3a7",
+      "size": 133,
+      "sha256": "01dde466634c5f214571fc10955356a9f2f3a9b27763a088fc70c4cacc73b1d6",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/01dde466634c5f214571fc10955356a9f2f3a9b27763a088fc70c4cacc73b1d6",
       "policy": "managed"
     },
     {
@@ -8868,9 +8889,9 @@
     },
     {
       "path": "config/dungeon_difficulty/difficulty_v2.json",
-      "size": 7662,
-      "sha256": "3029fbc2718c9689689002d561ab8efb3c5987a00ede30a62b5e3a2819b569d6",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/3029fbc2718c9689689002d561ab8efb3c5987a00ede30a62b5e3a2819b569d6",
+      "size": 6994,
+      "sha256": "6043f9eea077ad2e5e39270eea76847be7977af46047380219dcddf2a7defa89",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/6043f9eea077ad2e5e39270eea76847be7977af46047380219dcddf2a7defa89",
       "policy": "managed"
     },
     {
@@ -8896,9 +8917,9 @@
     },
     {
       "path": "config/dungeon_difficulty_addition/settings.json",
-      "size": 3692,
-      "sha256": "0bbf9ad0223ff7e20906f8671ee6adc1bd8ea081e90d1d0fa5ec2d9fd7b4dc8a",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/0bbf9ad0223ff7e20906f8671ee6adc1bd8ea081e90d1d0fa5ec2d9fd7b4dc8a",
+      "size": 3447,
+      "sha256": "f08d47efae754dc80bc96f40d65542527d209f74841672627ec0b93c5cd02017",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/f08d47efae754dc80bc96f40d65542527d209f74841672627ec0b93c5cd02017",
       "policy": "managed"
     },
     {
@@ -9261,8 +9282,8 @@
     {
       "path": "config/fabric/indigo-renderer.properties",
       "size": 290,
-      "sha256": "88c21c27e905343dc149af75bb4fd4df582fcc7676e1097c4d245ba15ef7d34c",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/88c21c27e905343dc149af75bb4fd4df582fcc7676e1097c4d245ba15ef7d34c",
+      "sha256": "f2ab7ed6dd2d1b52fdd6f12a9fb8aa4c482ae65e88547975e823a91d5cc9a592",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/f2ab7ed6dd2d1b52fdd6f12a9fb8aa4c482ae65e88547975e823a91d5cc9a592",
       "policy": "managed"
     },
     {
@@ -9701,9 +9722,9 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/premade_quests_08_bosses.snbt",
-      "size": 18795,
-      "sha256": "d61b6ac1b3119c47a18297e451a9283a7b2a3b079068803f4b6544b71ed80b69",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/d61b6ac1b3119c47a18297e451a9283a7b2a3b079068803f4b6544b71ed80b69",
+      "size": 18695,
+      "sha256": "f34617a02d1f9e9045b2f1af568c33271489623e68a399379d1b37326ca46ca2",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/f34617a02d1f9e9045b2f1af568c33271489623e68a399379d1b37326ca46ca2",
       "policy": "managed"
     },
     {
@@ -9715,9 +9736,9 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_alex_hunts.snbt",
-      "size": 7438,
-      "sha256": "bd5329909223a7f39c7ac84e63e31aaf376af22dbd6016c824c6e7b399a25ee3",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/bd5329909223a7f39c7ac84e63e31aaf376af22dbd6016c824c6e7b399a25ee3",
+      "size": 7338,
+      "sha256": "d4fa6ff36abff8de62a5f3d344a021d44ba59e6f1a90872cca00c2b7696b6cc3",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/d4fa6ff36abff8de62a5f3d344a021d44ba59e6f1a90872cca00c2b7696b6cc3",
       "policy": "managed"
     },
     {
@@ -9729,37 +9750,37 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_born_in_chaos.snbt",
-      "size": 7437,
-      "sha256": "adf5221888f2e45693c1aac011975f7ccb39a43db03ce8f776b56c0b611becbb",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/adf5221888f2e45693c1aac011975f7ccb39a43db03ce8f776b56c0b611becbb",
+      "size": 7064,
+      "sha256": "27de3006dbe705a21cbd09a350ee8da592fb0b679d5e70deee7d24b04e4fe780",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/27de3006dbe705a21cbd09a350ee8da592fb0b679d5e70deee7d24b04e4fe780",
       "policy": "managed"
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_bosses_rise.snbt",
-      "size": 4995,
-      "sha256": "73144fdfeb38e20dce01305bed7cc9433196a8f7149f6238b5673b3074778762",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/73144fdfeb38e20dce01305bed7cc9433196a8f7149f6238b5673b3074778762",
+      "size": 4895,
+      "sha256": "4fe4735e2717fd7c11c286228443d9c259c9995889f7a27cd167fa32650dd3ef",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/4fe4735e2717fd7c11c286228443d9c259c9995889f7a27cd167fa32650dd3ef",
       "policy": "managed"
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_cataclysm.snbt",
-      "size": 13978,
-      "sha256": "33c6c13c561228fb48a7363451da28be627607cdf2705abf57e0700f06fdd39d",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/33c6c13c561228fb48a7363451da28be627607cdf2705abf57e0700f06fdd39d",
+      "size": 13505,
+      "sha256": "40292a3800fb0a4452cbc3f0cddc3903b20155821fb8f4857260d9aba8844035",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/40292a3800fb0a4452cbc3f0cddc3903b20155821fb8f4857260d9aba8844035",
       "policy": "managed"
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_gear_magic.snbt",
-      "size": 6611,
-      "sha256": "fba17c97c3b718dcb7fe165e3a01c92a035249afd10906092415685b02e51531",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/fba17c97c3b718dcb7fe165e3a01c92a035249afd10906092415685b02e51531",
+      "size": 5980,
+      "sha256": "691d34484d4c230a75161590602b774edb64b4d79e6474f47b1c9cf4230de3bd",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/691d34484d4c230a75161590602b774edb64b4d79e6474f47b1c9cf4230de3bd",
       "policy": "managed"
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_goblincraft_minibosses.snbt",
-      "size": 1966,
-      "sha256": "80f83e390c6df98354f10d35db915e17a63820de6557d83c86a06baa4eae1e31",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/80f83e390c6df98354f10d35db915e17a63820de6557d83c86a06baa4eae1e31",
+      "size": 1875,
+      "sha256": "edfce562be661bc4b513ade7485504dc2988274ff756e961dd25d9ee62dcb858",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/edfce562be661bc4b513ade7485504dc2988274ff756e961dd25d9ee62dcb858",
       "policy": "managed"
     },
     {
@@ -9806,30 +9827,30 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_mass_destruction.snbt",
-      "size": 4193,
-      "sha256": "32d5abcf379097d0c7e4036e8524ff32714ad044f2da393955239ec455925c3a",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/32d5abcf379097d0c7e4036e8524ff32714ad044f2da393955239ec455925c3a",
+      "size": 4093,
+      "sha256": "751aeda3f3214ffb95029aaca992403fc46e18dc412bdb1205cd96395df7c325",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/751aeda3f3214ffb95029aaca992403fc46e18dc412bdb1205cd96395df7c325",
       "policy": "managed"
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_mowzies.snbt",
-      "size": 4165,
-      "sha256": "3077d5c1f80fe3a5489bf79e4ba679bcc8cbbe41e12bf39398755c9816f3e9d3",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/3077d5c1f80fe3a5489bf79e4ba679bcc8cbbe41e12bf39398755c9816f3e9d3",
+      "size": 3983,
+      "sha256": "20c9b0093c8c6e7a502f14f728bcdc94ea86330c45a5fec7a191a45aa73241d6",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/20c9b0093c8c6e7a502f14f728bcdc94ea86330c45a5fec7a191a45aa73241d6",
       "policy": "managed"
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_other_bosses.snbt",
-      "size": 9569,
-      "sha256": "4bc5321540c054a55017a34b3aa59c7f6db8b57a8389c717a30c081b7c0828ef",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/4bc5321540c054a55017a34b3aa59c7f6db8b57a8389c717a30c081b7c0828ef",
+      "size": 8869,
+      "sha256": "a8a7ef54025ec1bc2025b8e70fe4fd1226fa6e208a79cb73fe5b0b7d30aa1ab7",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/a8a7ef54025ec1bc2025b8e70fe4fd1226fa6e208a79cb73fe5b0b7d30aa1ab7",
       "policy": "managed"
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_tower_01.snbt",
-      "size": 6584,
-      "sha256": "583df7b333a39c4ed08c4c897b750cd67208b2602ddae6291687dbaf98229fec",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/583df7b333a39c4ed08c4c897b750cd67208b2602ddae6291687dbaf98229fec",
+      "size": 6484,
+      "sha256": "d89f12f774b330efac102369cb3b1d6b3147458121d1196f968d2b6d706f9245",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/d89f12f774b330efac102369cb3b1d6b3147458121d1196f968d2b6d706f9245",
       "policy": "managed"
     },
     {
@@ -9841,9 +9862,9 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_tower_03.snbt",
-      "size": 6815,
-      "sha256": "f901119aec25bf4b6a973cbcc46db6633db1b3bcc05ebac4e70921f06b90a689",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/f901119aec25bf4b6a973cbcc46db6633db1b3bcc05ebac4e70921f06b90a689",
+      "size": 6724,
+      "sha256": "69dfbb14b51c6a4313acce0a28e2d197fffbe28b3beb998eb45d500889baf815",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/69dfbb14b51c6a4313acce0a28e2d197fffbe28b3beb998eb45d500889baf815",
       "policy": "managed"
     },
     {
@@ -9855,9 +9876,9 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_tower_05.snbt",
-      "size": 6872,
-      "sha256": "4d18098ed2186251dc0d25ef27060c16a69fde842293b137141e3caba61d316f",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/4d18098ed2186251dc0d25ef27060c16a69fde842293b137141e3caba61d316f",
+      "size": 6499,
+      "sha256": "025d341091264e5cb12b21a4f09e82d80f7d89084ba3fa43339d26ae96ae52d0",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/025d341091264e5cb12b21a4f09e82d80f7d89084ba3fa43339d26ae96ae52d0",
       "policy": "managed"
     },
     {
@@ -9897,9 +9918,9 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/rpg_thingy_twilight_forest.snbt",
-      "size": 9555,
-      "sha256": "9ff69057503a954b79c5836ef94a6f3e390af8907a27aef20564716f7af42c60",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/9ff69057503a954b79c5836ef94a6f3e390af8907a27aef20564716f7af42c60",
+      "size": 9455,
+      "sha256": "6c458ce4a5d9995a8f395f68e146ec663f2073573004f661c443bdfeca9b49b2",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/6c458ce4a5d9995a8f395f68e146ec663f2073573004f661c443bdfeca9b49b2",
       "policy": "managed"
     },
     {
@@ -9918,9 +9939,9 @@
     },
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
-      "size": 143409,
-      "sha256": "bd9dddf4c9fce741b9a98b6af3c398e90a9a2759218029f2bc89c3bccf59b05a",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/bd9dddf4c9fce741b9a98b6af3c398e90a9a2759218029f2bc89c3bccf59b05a",
+      "size": 143466,
+      "sha256": "98c88f1683f71f9ef2a97bc8e3252c08cb444ee65d3d489716e013fe54951ff2",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/98c88f1683f71f9ef2a97bc8e3252c08cb444ee65d3d489716e013fe54951ff2",
       "policy": "managed"
     },
     {
@@ -10045,8 +10066,8 @@
     {
       "path": "config/fyrdnfealty/faction_heartbeat.txt",
       "size": 13,
-      "sha256": "82eed1ee53daf520c168df9ada453f7d983284ba43ef8bff717ae040c163b663",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/82eed1ee53daf520c168df9ada453f7d983284ba43ef8bff717ae040c163b663",
+      "sha256": "ca8390802ec44bc5ab64d0519d8a035b9f49e114ebac671de683aa3230a6a6ea",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/ca8390802ec44bc5ab64d0519d8a035b9f49e114ebac671de683aa3230a6a6ea",
       "policy": "managed"
     },
     {
@@ -10066,8 +10087,8 @@
     {
       "path": "config/fyrdnfealty/lastTaxGeneration.json",
       "size": 56,
-      "sha256": "a87879a39bdbd238a4355e6e5217fecd4ccef40b68d1b56294ff781c41d73d40",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/a87879a39bdbd238a4355e6e5217fecd4ccef40b68d1b56294ff781c41d73d40",
+      "sha256": "14e573e23dfebb1df4ef5956fa658a3603fd0f97706855024c182500f43df456",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/14e573e23dfebb1df4ef5956fa658a3603fd0f97706855024c182500f43df456",
       "policy": "managed"
     },
     {
@@ -10409,8 +10430,8 @@
     {
       "path": "config/iris.properties",
       "size": 306,
-      "sha256": "4cf7943771823ebedefdbfa3c07bf5471438ffc2a140b9ab0799f8d0685a38d1",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/4cf7943771823ebedefdbfa3c07bf5471438ffc2a140b9ab0799f8d0685a38d1",
+      "sha256": "65e871456907105b88e6f7594d0dde4eea9b46b35e48ad6bc629db23aaf5d54a",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/65e871456907105b88e6f7594d0dde4eea9b46b35e48ad6bc629db23aaf5d54a",
       "policy": "managed"
     },
     {
@@ -10723,9 +10744,9 @@
     },
     {
       "path": "config/LootPlusConfig.toml",
-      "size": 4545,
-      "sha256": "f3e4dc98a3bbe447282eda68d57faba23ee3a02e83cfbdbe4c2a351f0daa4a9d",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/f3e4dc98a3bbe447282eda68d57faba23ee3a02e83cfbdbe4c2a351f0daa4a9d",
+      "size": 4532,
+      "sha256": "8ee4d4c6f5ef2c4e129596e4cead294e1340e3ea1d287e0847b922809ad8e524",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/8ee4d4c6f5ef2c4e129596e4cead294e1340e3ea1d287e0847b922809ad8e524",
       "policy": "managed"
     },
     {
@@ -11396,8 +11417,8 @@
     {
       "path": "config/packetfixer.properties",
       "size": 488,
-      "sha256": "b0bb411342476d184d6e986b82d6e19fc6058403fe3b9260c33dc6ed10962b42",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/b0bb411342476d184d6e986b82d6e19fc6058403fe3b9260c33dc6ed10962b42",
+      "sha256": "57389ec10aaeb60db4df99cc3054cdc4575b8ddfc0d4323ec895ded21608f4d7",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/57389ec10aaeb60db4df99cc3054cdc4575b8ddfc0d4323ec895ded21608f4d7",
       "policy": "managed"
     },
     {
@@ -11570,16 +11591,16 @@
     },
     {
       "path": "config/punchy/menu_prefs.json",
-      "size": 127,
-      "sha256": "80ef0fe97804e55a6968a3633fcfeb0a29aa17e75b15f64a367f67a2b3711630",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/80ef0fe97804e55a6968a3633fcfeb0a29aa17e75b15f64a367f67a2b3711630",
+      "size": 126,
+      "sha256": "95edc24157f853f5126e6e17822a61e0f8c115053cb91346b3fe21db0d68d9fe",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/95edc24157f853f5126e6e17822a61e0f8c115053cb91346b3fe21db0d68d9fe",
       "policy": "managed"
     },
     {
       "path": "config/punchy/punchy_config.json",
-      "size": 2563,
-      "sha256": "06ff0248768451b9a619c3aa86e8a5516560bc113d3764ed74b69a5b5cf117b8",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/06ff0248768451b9a619c3aa86e8a5516560bc113d3764ed74b69a5b5cf117b8",
+      "size": 2560,
+      "sha256": "8c195f1218d29c89047bd86b9a1cdd564c34645ffa1e01be3e46ead888bf8cab",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/8c195f1218d29c89047bd86b9a1cdd564c34645ffa1e01be3e46ead888bf8cab",
       "policy": "managed"
     },
     {
@@ -11989,6 +12010,76 @@
       "policy": "managed"
     },
     {
+      "path": "config/remnant_mobs/client.json",
+      "size": 1218,
+      "sha256": "ce38b00b1208e781689e1b8af9769ec6a916a03e05483f04c87a92518ebfccb1",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/ce38b00b1208e781689e1b8af9769ec6a916a03e05483f04c87a92518ebfccb1",
+      "policy": "seed"
+    },
+    {
+      "path": "config/remnant_mobs/difficulty.json",
+      "size": 3257,
+      "sha256": "6f64852d6e542ea5437acd7c82e7063dba036f2a8eecd24b63a2d310db8cd7c6",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/6f64852d6e542ea5437acd7c82e7063dba036f2a8eecd24b63a2d310db8cd7c6",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/elites.json",
+      "size": 1230,
+      "sha256": "db54a18a525b7bb1124b3489e5c6a092f7cf9cb9957db39e28f79284ff9f2833",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/db54a18a525b7bb1124b3489e5c6a092f7cf9cb9957db39e28f79284ff9f2833",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/events.json",
+      "size": 2774,
+      "sha256": "13c29ae23d456bc58dc07d5c53d87967a3ffe8493293e4bf73ea4fca84b33905",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/13c29ae23d456bc58dc07d5c53d87967a3ffe8493293e4bf73ea4fca84b33905",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/levels.json",
+      "size": 4413,
+      "sha256": "16cf2e72d322b29361e54881269400181176a3411227b1921e0719b9e2daec07",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/16cf2e72d322b29361e54881269400181176a3411227b1921e0719b9e2daec07",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/loot.json",
+      "size": 2333,
+      "sha256": "74a1d1430654cb50569f3a7996c247fdee1aed0e5bd1fad8ba123e12a1ec0cc6",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/74a1d1430654cb50569f3a7996c247fdee1aed0e5bd1fad8ba123e12a1ec0cc6",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/progression.json",
+      "size": 2230,
+      "sha256": "8dc2f3c32ce53176dfba2012ed7f97b28824d234d4f62aa3b6eeb275462e0c69",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/8dc2f3c32ce53176dfba2012ed7f97b28824d234d4f62aa3b6eeb275462e0c69",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/ranks.json",
+      "size": 2076,
+      "sha256": "1f54a0076bdc9f08b0433132fdc19c0303e9eff97fe919f8544f6dcec6426deb",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/1f54a0076bdc9f08b0433132fdc19c0303e9eff97fe919f8544f6dcec6426deb",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/rewards.json",
+      "size": 1489,
+      "sha256": "e2ff5c93cfa8d85930b64f6bfc9ea1a18ff6f5a1c9fb5733a1e1df4027151261",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/e2ff5c93cfa8d85930b64f6bfc9ea1a18ff6f5a1c9fb5733a1e1df4027151261",
+      "policy": "managed"
+    },
+    {
+      "path": "config/remnant_mobs/traits.json",
+      "size": 4025,
+      "sha256": "13b69f12d4d2fd7251a2bf5bc48c82f5c4d631a49228f99cdd62f1a6be3b0123",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/13b69f12d4d2fd7251a2bf5bc48c82f5c4d631a49228f99cdd62f1a6be3b0123",
+      "policy": "managed"
+    },
+    {
       "path": "config/resourceful-config-web.json",
       "size": 196,
       "sha256": "97a66634ad620f2ed09ee31de4655446c49ae7fc74011f74aa3bde6f6db943b9",
@@ -12283,6 +12374,13 @@
       "policy": "seed"
     },
     {
+      "path": "config/solscharactersaves-server.toml",
+      "size": 1431,
+      "sha256": "e783a59b9594773c2d956795d73bad3f56dae428755f95a9818ae3e6fb74960a",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/e783a59b9594773c2d956795d73bad3f56dae428755f95a9818ae3e6fb74960a",
+      "policy": "managed"
+    },
+    {
       "path": "config/sophisticatedbackpacks-common.toml",
       "size": 118,
       "sha256": "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f",
@@ -12375,9 +12473,9 @@
     },
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
-      "size": 706638,
-      "sha256": "72b90df6c533cebd712f58492c9c0ee9def5aeaed9d63028304bb8bc199b6bb0",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/72b90df6c533cebd712f58492c9c0ee9def5aeaed9d63028304bb8bc199b6bb0",
+      "size": 707024,
+      "sha256": "36fbbeb1d532237675f90846b501ee9f95394dec5284bbb128c9ee4621cfbaa9",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/36fbbeb1d532237675f90846b501ee9f95394dec5284bbb128c9ee4621cfbaa9",
       "policy": "managed"
     },
     {
@@ -13664,8 +13762,8 @@
     {
       "path": "config/upgraded_chests-client.properties",
       "size": 229,
-      "sha256": "35c67925ec749bc6189d56d2c857225ac8ea8419b8f4161a0e6806a03ec262ef",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/35c67925ec749bc6189d56d2c857225ac8ea8419b8f4161a0e6806a03ec262ef",
+      "sha256": "a33562a8ba7407bfd8d140feafa9d204f5659b1138f770d999addf037f6d681b",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/a33562a8ba7407bfd8d140feafa9d204f5659b1138f770d999addf037f6d681b",
       "policy": "seed"
     },
     {
@@ -14916,11 +15014,11 @@
     },
     {
       "path": "config/team-cheese/pack-options.txt",
-      "size": 23259,
-      "sha256": "58441fedaf5e7dc49bd05d9043eaf5d2e9d21695a3353383da0af81c9483523e",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/58441fedaf5e7dc49bd05d9043eaf5d2e9d21695a3353383da0af81c9483523e",
+      "size": 23924,
+      "sha256": "5ef630be8e5278299faf286afa7054b2178dba38c30d50e672ea702816d8890c",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/5ef630be8e5278299faf286afa7054b2178dba38c30d50e672ea702816d8890c",
       "policy": "managed"
     }
   ],
-  "changelog": ":D x3"
+  "changelog": "New Loot System\nGave Classes BETTER FEATURES\nAdded Mob Levels\n\nGood Luck :D"
 }
