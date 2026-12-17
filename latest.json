@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "v4",
+  "version": "v5",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -7705,13 +7705,6 @@
       "policy": "managed"
     },
     {
-      "path": "config/colonyrank-discord.properties",
-      "size": 320,
-      "sha256": "7c98aafd7cb0f8a2b46fe45f29505c92793b3305ba08f1acfc1c6e819466b054",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/7c98aafd7cb0f8a2b46fe45f29505c92793b3305ba08f1acfc1c6e819466b054",
-      "policy": "managed"
-    },
-    {
       "path": "config/colonyrank.properties",
       "size": 64,
       "sha256": "71fc77aa30c2b5a442e002777d6bd66586fafe3f06c5b2d61826fbe3a6f87bf7",
@@ -9315,6 +9308,41 @@
       "policy": "seed"
     },
     {
+      "path": "config/fancymenu/profile.json",
+      "size": 149,
+      "sha256": "46b144a8860adfc680525e7467248baa0d8d8a1230b237dcd51fef953f2b1953",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/46b144a8860adfc680525e7467248baa0d8d8a1230b237dcd51fef953f2b1953",
+      "policy": "managed"
+    },
+    {
+      "path": "config/fancymenu/profiles/f4c91095-8ccc-573d-b78a-816595a9946b/assets/rpg-thingy/wordmark.png",
+      "size": 35117,
+      "sha256": "765e2afbaebe063aa8c580728cab9fa60a2564433dc34aab02b9e105804a3021",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/765e2afbaebe063aa8c580728cab9fa60a2564433dc34aab02b9e105804a3021",
+      "policy": "managed"
+    },
+    {
+      "path": "config/fancymenu/profiles/f4c91095-8ccc-573d-b78a-816595a9946b/customizablemenus.txt",
+      "size": 76,
+      "sha256": "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2",
+      "policy": "managed"
+    },
+    {
+      "path": "config/fancymenu/profiles/f4c91095-8ccc-573d-b78a-816595a9946b/customization/rpg_thingy_title.txt",
+      "size": 24088,
+      "sha256": "734943f25ad03a342f3d0ed1bc7ea628daf365659de24a2fb4c5b840849c52de",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/734943f25ad03a342f3d0ed1bc7ea628daf365659de24a2fb4c5b840849c52de",
+      "policy": "managed"
+    },
+    {
+      "path": "config/fancymenu/profiles/f4c91095-8ccc-573d-b78a-816595a9946b/profile.json",
+      "size": 298,
+      "sha256": "f564a49dbb19ecb273ba6f3a8051a57837223d7756e9fb9d95e999646320aade",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/f564a49dbb19ecb273ba6f3a8051a57837223d7756e9fb9d95e999646320aade",
+      "policy": "managed"
+    },
+    {
       "path": "config/fancymenu/ui_themes/cherry_blossom.json",
       "size": 9349,
       "sha256": "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452",
@@ -10097,6 +10125,13 @@
       "sha256": "1962fcd4dea30e254ee4f1e8932ada5e501c9e04b632ff0b8d50eecc1014a9c8",
       "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/1962fcd4dea30e254ee4f1e8932ada5e501c9e04b632ff0b8d50eecc1014a9c8",
       "policy": "managed"
+    },
+    {
+      "path": "config/fzzy_config/keybinds.toml",
+      "size": 6403,
+      "sha256": "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
+      "policy": "seed"
     },
     {
       "path": "config/gachawaifus-client.toml",
@@ -13767,13 +13802,6 @@
       "policy": "managed"
     },
     {
-      "path": "config/voicechat/player-volumes.properties",
-      "size": 44,
-      "sha256": "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96",
-      "policy": "managed"
-    },
-    {
       "path": "config/voicechat/translations.properties",
       "size": 1182,
       "sha256": "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1",
@@ -14320,27 +14348,6 @@
       "policy": "managed"
     },
     {
-      "path": "fancymenu_data/last_world.fmdata",
-      "size": 85,
-      "sha256": "61f8a638f05018a085878cf384c8d9de4963ba27b863cb71993bbf914062b0ac",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/61f8a638f05018a085878cf384c8d9de4963ba27b863cb71993bbf914062b0ac",
-      "policy": "managed"
-    },
-    {
-      "path": "fancymenu_data/seamless_world_loading/server_4ca00bc03ee16f2c229af77a533891a0ff357c89.png",
-      "size": 1116554,
-      "sha256": "08f84a2e136ff27b20fb481249eeb2ead21f07ddc126bf3fbc288ba97f052bdf",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/08f84a2e136ff27b20fb481249eeb2ead21f07ddc126bf3fbc288ba97f052bdf",
-      "policy": "managed"
-    },
-    {
-      "path": "fancymenu_data/seamless_world_loading/world_baedffc9d47a30887ad1ea9f6555a2087a4b206c.png",
-      "size": 790167,
-      "sha256": "78aa776dbe51f35edc4bab4d4b6b981cac8b7ab4b6a21e008c767545de34438d",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/78aa776dbe51f35edc4bab4d4b6b981cac8b7ab4b6a21e008c767545de34438d",
-      "policy": "managed"
-    },
-    {
       "path": "global_packs/required_data/RPG-Thingy-PMMO-Professions.zip",
       "size": 551,
       "sha256": "9f3bdfa01d12b3aabaec22b14478aad4ad0463df96c1f7bbc5e10cdaef92c7b1",
@@ -14871,6 +14878,14 @@
       "sha256": "446b323c3c320e6ab5a7ae77bf9a0ae83b5f6f69e5639d77dae5f1c1e4b4f386",
       "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/446b323c3c320e6ab5a7ae77bf9a0ae83b5f6f69e5639d77dae5f1c1e4b4f386",
       "policy": "managed"
+    },
+    {
+      "path": "options.txt",
+      "size": 23232,
+      "sha256": "36867cc092a03ba5f9dbe512f919b797cfbc3d018f02081507087a7f815dc5a8",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/36867cc092a03ba5f9dbe512f919b797cfbc3d018f02081507087a7f815dc5a8",
+      "policy": "seed"
     }
-  ]
+  ],
+  "changelog": ":D x2"
 }
