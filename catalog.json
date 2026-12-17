@@ -7,7 +7,10 @@
       "minecraft": "1.21.1",
       "neoforge": "21.1.268",
       "manifest": "latest.json",
-      "server": null
+      "server": {
+        "host": "69.202.189.128",
+        "port": 25565
+      }
     }
   ]
 }
