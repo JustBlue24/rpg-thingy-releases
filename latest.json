@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "v5",
+  "version": "v6",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -1073,6 +1073,13 @@
       "size": 40207,
       "sha256": "4a8eb52e16878204d15d6bd8b95c63fe51c975ac984170bf1cd4d041e8ba449e",
       "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/4a8eb52e16878204d15d6bd8b95c63fe51c975ac984170bf1cd4d041e8ba449e",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/defaultoptions-neoforge-1.21.1-21.1.8.jar",
+      "size": 105507,
+      "sha256": "d12790dc1f0857778d282c00ad5be56882ac6fce44769c1f012be09b5604874a",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/d12790dc1f0857778d282c00ad5be56882ac6fce44769c1f012be09b5604874a",
       "policy": "managed"
     },
     {
@@ -7588,8 +7595,8 @@
     {
       "path": "config/chunky/tasks/minecraft/overworld.properties",
       "size": 131,
-      "sha256": "0ecab35db45f1569a3a83408edf1c19f48032a2058f5d13f962d484f3cb3e132",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/0ecab35db45f1569a3a83408edf1c19f48032a2058f5d13f962d484f3cb3e132",
+      "sha256": "0e2eacc01cd6e11b419fc5f333f9ddc99fbcfbc88008ba72e65e8af23412e3a7",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/0e2eacc01cd6e11b419fc5f333f9ddc99fbcfbc88008ba72e65e8af23412e3a7",
       "policy": "managed"
     },
     {
@@ -8699,6 +8706,34 @@
       "policy": "managed"
     },
     {
+      "path": "config/defaultoptions/keybindings.txt",
+      "size": 21094,
+      "sha256": "491251045fe237a619cefb0728c4e72ebad352b2be4d1a9fed6cf8b3f360c0e5",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/491251045fe237a619cefb0728c4e72ebad352b2be4d1a9fed6cf8b3f360c0e5",
+      "policy": "managed"
+    },
+    {
+      "path": "config/defaultoptions/options.txt",
+      "size": 3480,
+      "sha256": "42dac0ec7cee8d76a0c0a6e25804b11fa17ffafdadff3d954d47811d32a5448a",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/42dac0ec7cee8d76a0c0a6e25804b11fa17ffafdadff3d954d47811d32a5448a",
+      "policy": "managed"
+    },
+    {
+      "path": "config/defaultoptions/servers.dat",
+      "size": 76,
+      "sha256": "d816690f8bbeda52ecf55c8d43dee301b49acff481a6892c6c20450a5db5a5ea",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/d816690f8bbeda52ecf55c8d43dee301b49acff481a6892c6c20450a5db5a5ea",
+      "policy": "managed"
+    },
+    {
+      "path": "config/defaultoptions-common.toml",
+      "size": 1595,
+      "sha256": "042a7c4aeb260c1213f4d41c0b486e31e31467b03dd78f85819a3b68f5723bcb",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/042a7c4aeb260c1213f4d41c0b486e31e31467b03dd78f85819a3b68f5723bcb",
+      "policy": "managed"
+    },
+    {
       "path": "config/dimdungeons-client.toml",
       "size": 286,
       "sha256": "933d3f15e6968e150293acf6e4d1d7e6ac739be4afdcc946bcae7a8c4b060285",
@@ -9226,8 +9261,8 @@
     {
       "path": "config/fabric/indigo-renderer.properties",
       "size": 290,
-      "sha256": "2ecb3ad4a806905e8ea978b7d999e6303b5eee1f8972a5319ea4375c5f615d6d",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/2ecb3ad4a806905e8ea978b7d999e6303b5eee1f8972a5319ea4375c5f615d6d",
+      "sha256": "88c21c27e905343dc149af75bb4fd4df582fcc7676e1097c4d245ba15ef7d34c",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/88c21c27e905343dc149af75bb4fd4df582fcc7676e1097c4d245ba15ef7d34c",
       "policy": "managed"
     },
     {
@@ -10010,8 +10045,8 @@
     {
       "path": "config/fyrdnfealty/faction_heartbeat.txt",
       "size": 13,
-      "sha256": "f208a7fd7f2c809c12b22f20ed0dc99395d80b5a8fb775e6139b9960dbf5405b",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/f208a7fd7f2c809c12b22f20ed0dc99395d80b5a8fb775e6139b9960dbf5405b",
+      "sha256": "82eed1ee53daf520c168df9ada453f7d983284ba43ef8bff717ae040c163b663",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/82eed1ee53daf520c168df9ada453f7d983284ba43ef8bff717ae040c163b663",
       "policy": "managed"
     },
     {
@@ -10031,8 +10066,8 @@
     {
       "path": "config/fyrdnfealty/lastTaxGeneration.json",
       "size": 56,
-      "sha256": "81b05f301f3044e14c9a4906d4daf4eaa9a1a5f7517b38bfb87c4fe298a8c110",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/81b05f301f3044e14c9a4906d4daf4eaa9a1a5f7517b38bfb87c4fe298a8c110",
+      "sha256": "a87879a39bdbd238a4355e6e5217fecd4ccef40b68d1b56294ff781c41d73d40",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/a87879a39bdbd238a4355e6e5217fecd4ccef40b68d1b56294ff781c41d73d40",
       "policy": "managed"
     },
     {
@@ -10374,8 +10409,8 @@
     {
       "path": "config/iris.properties",
       "size": 306,
-      "sha256": "0c89b3783db84a9e8e4f0aa042dcbbfe323d164f6c7d0053f454d81981746db8",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/0c89b3783db84a9e8e4f0aa042dcbbfe323d164f6c7d0053f454d81981746db8",
+      "sha256": "4cf7943771823ebedefdbfa3c07bf5471438ffc2a140b9ab0799f8d0685a38d1",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/4cf7943771823ebedefdbfa3c07bf5471438ffc2a140b9ab0799f8d0685a38d1",
       "policy": "managed"
     },
     {
@@ -11361,8 +11396,8 @@
     {
       "path": "config/packetfixer.properties",
       "size": 488,
-      "sha256": "389c00750bde9a79aef048f5f7486da2a46d6294095630649d6caa679372c33f",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/389c00750bde9a79aef048f5f7486da2a46d6294095630649d6caa679372c33f",
+      "sha256": "b0bb411342476d184d6e986b82d6e19fc6058403fe3b9260c33dc6ed10962b42",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/b0bb411342476d184d6e986b82d6e19fc6058403fe3b9260c33dc6ed10962b42",
       "policy": "managed"
     },
     {
@@ -13628,9 +13663,9 @@
     },
     {
       "path": "config/upgraded_chests-client.properties",
-      "size": 228,
-      "sha256": "cfe2ee1682f5b9fe0581fa456f5d335ebae2d37caf7b3d15a0e604a4d4f98995",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/cfe2ee1682f5b9fe0581fa456f5d335ebae2d37caf7b3d15a0e604a4d4f98995",
+      "size": 229,
+      "sha256": "35c67925ec749bc6189d56d2c857225ac8ea8419b8f4161a0e6806a03ec262ef",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/35c67925ec749bc6189d56d2c857225ac8ea8419b8f4161a0e6806a03ec262ef",
       "policy": "seed"
     },
     {
@@ -14880,12 +14915,12 @@
       "policy": "managed"
     },
     {
-      "path": "options.txt",
-      "size": 23232,
-      "sha256": "36867cc092a03ba5f9dbe512f919b797cfbc3d018f02081507087a7f815dc5a8",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/36867cc092a03ba5f9dbe512f919b797cfbc3d018f02081507087a7f815dc5a8",
-      "policy": "seed"
+      "path": "config/team-cheese/pack-options.txt",
+      "size": 23259,
+      "sha256": "58441fedaf5e7dc49bd05d9043eaf5d2e9d21695a3353383da0af81c9483523e",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/58441fedaf5e7dc49bd05d9043eaf5d2e9d21695a3353383da0af81c9483523e",
+      "policy": "managed"
     }
   ],
-  "changelog": ":D x2"
+  "changelog": ":D x3"
 }
