@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "v8",
+  "version": "v9",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -2987,10 +2987,10 @@
       "policy": "managed"
     },
     {
-      "path": "mods/RPG-Thingy-Core-1.1.1-beta.jar",
-      "size": 52267,
-      "sha256": "5702a24d8776a9e8e12e56bda4d5d6e50af00eabe557dab72307c5a2a9d3c164",
-      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/5702a24d8776a9e8e12e56bda4d5d6e50af00eabe557dab72307c5a2a9d3c164",
+      "path": "mods/RPG-Thingy-Core-1.1.2-beta.jar",
+      "size": 52880,
+      "sha256": "b140a49d96284042774cae467b0a3fa9e2fcd3e42fa7a10cfd4fc120b03c9431",
+      "url": "https://pub-3aa53bfc0979409785ef867f73e87271.r2.dev/objects/b140a49d96284042774cae467b0a3fa9e2fcd3e42fa7a10cfd4fc120b03c9431",
       "policy": "managed"
     },
     {
@@ -15020,5 +15020,5 @@
       "policy": "managed"
     }
   ],
-  "changelog": "New Loot System\nGave Classes BETTER FEATURES\nAdded Mob Levels\n\nGood Luck :D"
+  "changelog": "Fixed Bard Crashing Server"
 }
