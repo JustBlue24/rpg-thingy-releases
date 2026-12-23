@@ -2,8 +2,6 @@
 
 [Download Team Cheese for Windows (64-bit)](https://github.com/JustBlue24/rpg-thingy-releases/releases/latest/download/Team-Cheese-Setup.exe)
 
-I made Team Cheese so my friends and I could play RPG Thingy without having to send everyone a new zip every time I changed a mod.
-
 Run `Team-Cheese-Setup.exe`, pick where you want Minecraft installed, then sign in under **Account** with the Microsoft account you use for Minecraft Java Edition.
 
 Open **Library**, select **RPG Thingy**, and click **Install**. Once it’s done, click **Play**. The launcher takes care of Java, Minecraft, and NeoForge.
